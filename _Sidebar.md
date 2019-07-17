@@ -1,2 +1,2 @@
 # 更多链接
-[开发者个人主页](http://estar.zone/)
+[奕星球](http://estar.zone/)
