@@ -6,7 +6,7 @@
 
 # 下载链接
 * [E Writer 1.1.0](https://github.com/HelloEStar/E.App/files/4134727/E.Writer.1.1.0.20030.zip)
-* [E Player 1.1.0]()
+* [E Player 1.1.0](https://github.com/HelloEStar/E.App/files/4142420/E.Player.1.1.0.20032.zip)
 * [E Number 1.1.0]()
 * [E Updater 1.1.0]()
 
