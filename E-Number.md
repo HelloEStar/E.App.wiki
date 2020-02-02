@@ -1,7 +1,8 @@
 # 软件简介
-E Number是一款我从2017年10月份左右开始自主研发的随机数生成器，能够在Windows 10平台运行，是一款WPF（Windows Presentation Foundation）应用，它算是我软件开发路上的第一作。
-2018年9月，我将此软件的源代码开源并托管在了Github上，有兴趣的朋友可以点击下方相关链接浏览。
-如果你对此作品有任何意见和建议，欢迎在下方评论或者给我留言。
+E Number是一款我从2017年10月份左右开始自主开发的随机数生成器，能够在Windows 10平台运行，是一款WPF（Windows Presentation Foundation）应用，它算是我软件开发路上的第一作。
+2018年9月，我将此软件的源代码开源并托管在了Github上。
+如果你对此作品有任何意见或建议，请前往[反馈页面](https://github.com/HelloEStar/E.App/issues
+)。
 
 # 更新日志
 ## v1.1.0.20033 
