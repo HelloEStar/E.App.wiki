@@ -1,5 +1,7 @@
 # 软件简介
-E Updater是一款我从2019年1月份左右开始自主研发的软件更新器，用于安装管理我所开发的所有E系列软件。能够在Windows 10平台运行，是一款WPF（Windows Presentation Foundation）应用。
+E Updater是一款我从2019年1月份左右开始自主研发的软件更新器，用于安装管理我所开发的所有E系列软件。能够在Windows 10平台运行，是一款WPF（Windows Presentation Foundation）应用。  
+如果你对此作品有任何意见或建议，请前往[反馈页面](https://github.com/HelloEStar/E.App/issues
+)。
 
 # 更新日志
 ## v1.0.0.19202
