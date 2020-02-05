@@ -2,3 +2,4 @@
 * [E Player 媒体播放器](https://github.com/HelloEStar/E.App/wiki/E-Player)
 * [E Number 随机数生成器](https://github.com/HelloEStar/E.App/wiki/E-Number)
 * [E Updater 软件更新器](https://github.com/HelloEStar/E.App/wiki/E-Updater)
+* [E Role 人设生成器](https://github.com/HelloEStar/E.App/wiki/E-Role)
