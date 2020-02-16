@@ -6,7 +6,7 @@
 * [E Role 人设生成器](https://github.com/HelloEStar/E.App/wiki/E-Role)
 
 # 下载链接
-* [E Updater 1.1.0](https://github.com/HelloEStar/E.App/files/4209588/E.Updater.1.1.0.20047.zip)
+* [E Updater 1.1.1](https://github.com/HelloEStar/E.App/files/4209681/E.Updater.1.1.1.20047.zip)
 * [E Writer 1.1.2](https://github.com/HelloEStar/E.App/files/4209401/E.Writer.1.1.2.20047.zip)
 * [E Player 1.1.1](https://github.com/HelloEStar/E.App/files/4209408/E.Player.1.1.1.20047.zip)
 * [E Number 1.1.1](https://github.com/HelloEStar/E.App/files/4209404/E.Number.1.1.1.20047.zip)
